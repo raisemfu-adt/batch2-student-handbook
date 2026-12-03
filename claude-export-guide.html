@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>สำรองงานจาก Claude Team</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #ffffff;
+      --text: #111827;
+      --muted: #6b7280;
+      --border: #d1d5db;
+      --soft: #f8fafc;
+      --accent: #1e4d8c;
+      --accent-soft: #eff6ff;
+      --warn: #b45309;
+      --warn-soft: #fffbeb;
+      --danger: #b91c1c;
+      --danger-soft: #fef2f2;
+      --code-bg: #f1f5f9;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Sarabun', sans-serif; background: var(--bg); color: var(--text); font-size: 15px; line-height: 1.7; -webkit-font-smoothing: antialiased; }
+    .wrap { max-width: 860px; margin: 0 auto; padding: 32px 16px 64px; }
+    a { color: var(--accent); }
+    .back { font-size: 14px; display: inline-block; margin-bottom: 18px; }
+    header { border-bottom: 3px solid var(--accent); padding-bottom: 18px; margin-bottom: 22px; }
+    .tag { font-size: 12px; font-weight: 600; letter-spacing: .06em; color: var(--accent); }
+    h1 { font-size: 26px; line-height: 1.35; margin: 6px 0 6px; }
+    h2 { font-size: 20px; margin: 34px 0 10px; padding-top: 6px; color: var(--accent); }
+    h3 { font-size: 16px; margin: 20px 0 6px; }
+    p { margin: 0 0 10px; }
+    ul, ol { margin: 4px 0 12px 22px; }
+    li { margin-bottom: 4px; }
+    .muted { color: var(--muted); font-size: 14px; }
+    .box { border: 1px solid var(--border); border-radius: 4px; padding: 14px 16px; margin: 12px 0; }
+    .box.danger { border-color: #fca5a5; background: var(--danger-soft); }
+    .box.warn { border-color: #fcd34d; background: var(--warn-soft); }
+    .box.info { border-color: #bfdbfe; background: var(--accent-soft); }
+    .dates { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; margin: 14px 0; }
+    .date { border: 1px solid var(--border); border-radius: 4px; padding: 12px 14px; }
+    .date .k { font-size: 13px; color: var(--muted); }
+    .date .v { font-size: 18px; font-weight: 700; }
+    .date.hard { border-color: var(--danger); }
+    .date.hard .v { color: var(--danger); }
+    .toc { border: 1px solid var(--border); border-radius: 4px; padding: 12px 16px; background: var(--soft); }
+    .toc ol { margin-bottom: 0; }
+    code { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 13px; background: var(--code-bg); padding: 1px 5px; border-radius: 3px; word-break: break-all; }
+    pre { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 13px; background: var(--code-bg); border: 1px solid var(--border); border-radius: 4px; padding: 10px 12px; overflow-x: auto; margin: 8px 0 12px; white-space: pre-wrap; word-break: break-word; }
+    table { width: 100%; border-collapse: collapse; margin: 10px 0 14px; font-size: 14px; }
+    th, td { border: 1px solid var(--border); padding: 8px 10px; text-align: left; vertical-align: top; }
+    th { background: var(--soft); font-weight: 600; }
+    .table-wrap { overflow-x: auto; }
+    .step { font-weight: 600; }
+    .check li { list-style: none; margin-left: -22px; padding-left: 26px; position: relative; }
+    .check li::before { content: ""; position: absolute; left: 2px; top: 6px; width: 13px; height: 13px; border: 1.5px solid var(--accent); border-radius: 2px; }
+    .label { display: inline-block; font-size: 12px; font-weight: 600; border: 1px solid var(--border); border-radius: 3px; padding: 0 6px; margin-right: 4px; color: var(--muted); }
+    footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--border); font-size: 13px; color: var(--muted); }
+    @media (max-width: 560px) { h1 { font-size: 22px; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="index.html">กลับไปหน้าคู่มือผู้เรียน</a>
+
+    <header>
+      <div class="tag">คู่มือผู้เรียน รุ่น 2 | ประกาศสำคัญ</div>
+      <h1>สำรองงานออกจาก Claude Team และยกเลิกการเชื่อมต่อ</h1>
+      <p class="muted">ปรับปรุงล่าสุด 3 ธันวาคม 2569</p>
+    </header>
+
+    <div class="box danger">
+      <strong>โครงการจะหยุดจ่ายค่าบริการ Claude Team</strong> บัญชีใน workspace ของโครงการใช้งานได้ถึง <strong>วันที่ 24 ธันวาคม 2569</strong> เท่านั้น
+      หลังจากนั้นจะเข้าถึงแชต Projects Artifacts และ Skills ใน workspace นี้ไม่ได้อีก และ<strong>กู้คืนไม่ได้</strong>
+    </div>
+
+    <div class="dates">
+      <div class="date">
+        <div class="k">ควรสำรองให้เสร็จภายใน</div>
+        <div class="v">17 ธ.ค. 2569</div>
+        <div class="muted">ก่อนเดินทางไป Showcase เชียงใหม่ 18–20 ธ.ค.</div>
+      </div>
+      <div class="date hard">
+        <div class="k">วันสุดท้ายที่ใช้งานได้</div>
+        <div class="v">24 ธ.ค. 2569</div>
+        <div class="muted">หลังจากนี้เข้า workspace ไม่ได้</div>
+      </div>
+    </div>
+
+    <div class="toc">
+      <strong>ทำตามลำดับนี้</strong>
+      <ol>
+        <li><a href="#what">สิ่งที่ต้องสำรอง (เช็กลิสต์)</a></li>
+        <li><a href="#artifacts">Artifacts</a></li>
+        <li><a href="#chats">แชตสำคัญ</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills, Styles, Memory และค่าตั้งส่วนตัว</a></li>
+        <li><a href="#code">งานใน Claude Code</a></li>
+        <li><a href="#disconnect">ยกเลิกการเชื่อมต่อ Connectors / MCP (ทำหลังสำรองเสร็จ)</a></li>
+        <li><a href="#faq">คำถามที่พบบ่อย</a></li>
+      </ol>
+    </div>
+
+    <div class="box info">
+      <strong>ก่อนเริ่ม:</strong> สร้างโฟลเดอร์ในเครื่องหรือใน Google Drive ของตนเอง เช่น <code>Claude-Backup-RAISE2</code>
+      แล้วแบ่งโฟลเดอร์ย่อย <code>artifacts</code>, <code>chats</code>, <code>projects</code>, <code>skills</code>
+      เพื่อเก็บไฟล์ทุกอย่างไว้ที่เดียว<br>
+      <span class="muted">ชื่อเมนูใน Claude อาจต่างไปเล็กน้อยตามเวอร์ชันหรือภาษาที่ตั้งไว้ ถ้าหาไม่เจอ ให้ดูไอคอนหรือเมนูที่มีความหมายใกล้เคียง</span>
+    </div>
+
+    <h2 id="what">1. สิ่งที่ต้องสำรอง (เช็กลิสต์)</h2>
+    <ul class="check">
+      <li>Artifacts ทุกชิ้นที่ยังต้องใช้ (หน้าเว็บ แอป เอกสาร สไลด์ แผนภาพ)</li>
+      <li>สรุปแชตสำคัญ และพรอมต์ที่ใช้ซ้ำได้</li>
+      <li>Project instructions และไฟล์ใน Project knowledge</li>
+      <li>Skills ที่สร้างเองหรืออัปโหลดเอง</li>
+      <li>Styles, Memory และค่าตั้งส่วนตัว (Personal preferences)</li>
+      <li>โค้ดที่ทำบน Claude Code บนเว็บ (push ขึ้น GitHub ของตนเอง)</li>
+      <li>รายละเอียดงานตั้งเวลา (Scheduled tasks) ถ้ามี</li>
+      <li>หลังสำรองเสร็จ: ยกเลิกการเชื่อมต่อ Connectors / MCP และถอนสิทธิ์ที่บริการต้นทาง</li>
+    </ul>
+    <p class="muted">ในแผน Team ผู้ใช้ทั่วไปมักไม่มีปุ่ม Export data แบบทั้งบัญชี จึงต้องสำรองเองทีละรายการตามหัวข้อด้านล่าง</p>
+
+    <h2 id="artifacts">2. Artifacts</h2>
+    <ol>
+      <li>เปิดแชตที่มี Artifact หรือเปิดจากหน้ารวม Artifacts ในแถบด้านซ้าย</li>
+      <li>เปิด Artifact ให้แสดงเต็มแผง แล้วหาปุ่ม <span class="step">Download</span> หรือเมนู (จุดสามจุด) มุมขวาบน</li>
+      <li>เลือกดาวน์โหลดเป็นไฟล์ (เช่น <code>.html</code>, <code>.md</code>, <code>.jsx</code>, <code>.svg</code>) ถ้าไม่มีให้เลือก ให้กด <span class="step">Copy</span> แล้ววางลงไฟล์ใหม่ในเครื่อง ตั้งนามสกุลให้ตรงชนิด</li>
+      <li>Artifact ที่เป็นหน้าเว็บ (HTML) ให้ลองเปิดไฟล์ที่ดาวน์โหลดด้วยเบราว์เซอร์ เพื่อตรวจว่าแสดงผลได้</li>
+      <li>ถ้ามีหลายเวอร์ชัน ให้เลือกเวอร์ชันล่าสุดก่อนดาวน์โหลด</li>
+    </ol>
+    <div class="box warn">
+      ลิงก์ Artifact ที่เคยแชร์หรือ Publish ให้คนอื่น <strong>จะใช้ไม่ได้หลังวันที่ 24 ธ.ค.</strong>
+      ถ้าลิงก์นั้นอยู่ในสไลด์ รายงาน หรือ pitch deck ของกลุ่ม ให้ย้ายไฟล์ไปไว้ที่อื่นแล้วเปลี่ยนลิงก์ เช่น GitHub Pages, Firebase Hosting หรือ Google Drive
+    </div>
+
+    <h2 id="chats">3. แชตสำคัญ</h2>
+    <p>ไม่ต้องสำรองทุกแชต เลือกเฉพาะแชตที่มีการตัดสินใจ โค้ด หรือพรอมต์ที่ยังใช้ต่อ วิธีที่เร็วที่สุดคือให้ Claude สรุปให้</p>
+    <ol>
+      <li>เปิดแชตนั้น แล้วพิมพ์พรอมต์ด้านล่างต่อท้าย</li>
+      <li>คัดลอกผลลัพธ์ (ปุ่ม Copy ใต้คำตอบ) ไปวางในไฟล์ <code>.md</code> หรือ Google Docs ตั้งชื่อไฟล์ตามหัวข้อแชตและวันที่</li>
+      <li>ถ้าในแชตมีโค้ดยาวหรือไฟล์แนบสำคัญ ให้คัดลอกหรือดาวน์โหลดเก็บแยกด้วย</li>
+    </ol>
+    <pre>สรุปบทสนทนานี้เป็น Markdown เพื่อเก็บไว้ใช้ต่อนอก Claude โดยมีหัวข้อ:
+1) เป้าหมายของงาน
+2) สิ่งที่ตัดสินใจแล้ว และเหตุผล
+3) ผลลัพธ์สุดท้าย (โค้ด ลิงก์ ไฟล์ที่ได้)
+4) พรอมต์สำคัญที่ใช้ได้ผล (คัดลอกแบบเต็ม)
+5) งานที่ยังค้าง และขั้นตอนถัดไป</pre>
+
+    <h2 id="projects">4. Projects</h2>
+    <ol>
+      <li>เปิดเมนู <span class="step">Projects</span> ในแถบด้านซ้าย แล้วเข้าไปทีละ Project</li>
+      <li><strong>Project instructions:</strong> เปิดส่วนคำสั่งของ Project คัดลอกข้อความทั้งหมด เก็บเป็น <code>instructions.md</code></li>
+      <li><strong>Project knowledge:</strong> ไฟล์ที่เคยอัปโหลดไว้ ถ้ามีต้นฉบับอยู่ในเครื่องหรือ Drive แล้วไม่ต้องทำอะไร ถ้าไม่มีต้นฉบับ ให้เปิดไฟล์นั้นแล้วคัดลอกเนื้อหาออกมาเก็บ</li>
+      <li>แชตใน Project ให้สรุปตามหัวข้อ 3</li>
+    </ol>
+
+    <h2 id="skills">5. Skills, Styles, Memory และค่าตั้งส่วนตัว</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>รายการ</th><th>อยู่ที่ไหน</th><th>วิธีสำรอง</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><strong>Skills</strong></td>
+            <td>Settings &gt; Capabilities &gt; Skills</td>
+            <td>เลือก Skill ที่สร้างหรืออัปโหลดเอง แล้วดาวน์โหลดไฟล์ <code>.zip</code> ถ้าไม่มีปุ่มดาวน์โหลด ให้เปิดดูแล้วคัดลอกเนื้อหา <code>SKILL.md</code> และไฟล์ประกอบทุกไฟล์ เก็บไว้ในโฟลเดอร์ชื่อเดียวกับ Skill (Skill ที่ระบบมีให้อยู่แล้วไม่ต้องสำรอง)</td>
+          </tr>
+          <tr>
+            <td><strong>Styles</strong></td>
+            <td>เมนูเลือกสไตล์ในช่องพิมพ์ข้อความ</td>
+            <td>เปิดสไตล์ที่สร้างเอง กดแก้ไข แล้วคัดลอกคำอธิบายสไตล์เก็บไว้</td>
+          </tr>
+          <tr>
+            <td><strong>Memory</strong></td>
+            <td>Settings &gt; Capabilities (ส่วน Memory)</td>
+            <td>เปิดดูสิ่งที่ Claude จำไว้ คัดลอกส่วนที่มีประโยชน์ เก็บเป็น <code>memory.md</code></td>
+          </tr>
+          <tr>
+            <td><strong>Personal preferences</strong></td>
+            <td>Settings &gt; Profile (หรือ General)</td>
+            <td>คัดลอกข้อความที่ตั้งไว้ว่าอยากให้ Claude ตอบแบบไหน</td>
+          </tr>
+          <tr>
+            <td><strong>Scheduled tasks</strong></td>
+            <td>เมนูงานตั้งเวลา (ถ้าเคยใช้)</td>
+            <td>จดพรอมต์และรอบเวลาไว้ งานเหล่านี้จะหยุดทำงานหลังวันที่ 24 ธ.ค.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="code">6. งานใน Claude Code</h2>
+    <ul>
+      <li><strong>Claude Code ในเครื่องตนเอง (Terminal, VS Code, Desktop app):</strong> ไฟล์โปรเจกต์ <code>CLAUDE.md</code> และ Skills ใน <code>~/.claude/skills</code> อยู่ในเครื่องอยู่แล้ว ไม่หายไป แต่ให้ commit และ push โค้ดขึ้น GitHub ของตนเองให้ครบ</li>
+      <li><strong>Claude Code บนเว็บ (claude.ai/code):</strong> งานอยู่บนเครื่องของ Anthropic ให้สั่ง push branch หรือเปิด Pull Request เข้า repo GitHub ของตนเองให้เรียบร้อย แล้วตรวจใน GitHub ว่าไฟล์ขึ้นครบ</li>
+      <li>แอปที่ Deploy ไว้แล้ว เช่น Firebase Hosting หรือ GitHub Pages ไม่ได้อยู่ใน Claude จึงยังใช้งานได้ตามปกติ</li>
+    </ul>
+
+    <h2 id="disconnect">7. ยกเลิกการเชื่อมต่อ Connectors / MCP</h2>
+    <div class="box warn">
+      <strong>ทำหลังสำรองงานเสร็จแล้วเท่านั้น</strong> และควรทำทุกคน เพราะสิทธิ์ที่เคยกดอนุญาตไว้ (เช่น ให้อ่าน Google Drive, Gmail, GitHub) จะยังค้างอยู่ที่ฝั่งบริการต้นทาง แม้ workspace จะหยุดใช้แล้วก็ตาม
+      การถอนสิทธิ์ใช้เวลาไม่กี่นาที และถ้าภายหลังใช้ Claude บัญชีส่วนตัว ก็เชื่อมต่อใหม่ได้
+    </div>
+
+    <h3>7.1 ใน Claude (เว็บ หรือ Desktop app)</h3>
+    <ol>
+      <li>ไปที่ <span class="step">Settings &gt; Connectors</span></li>
+      <li>กด <span class="step">Disconnect</span> ทีละรายการจนหมด (Google Drive, Gmail, Calendar, GitHub, Notion และอื่น ๆ)</li>
+      <li>ถ้ามี Custom connector ที่เพิ่มเอง (ใส่ URL ของ MCP server) ให้ลบออกด้วย</li>
+    </ol>
+
+    <h3>7.2 ถอนสิทธิ์ที่บริการต้นทาง (สำคัญ)</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>บริการ</th><th>ไปที่</th><th>ทำอะไร</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>Google (Drive, Gmail, Calendar)</td>
+            <td><a href="https://myaccount.google.com/connections" target="_blank" rel="noopener">myaccount.google.com/connections</a><br><span class="muted">หน้า Linked apps (แอปที่ลิงก์) ของบัญชี Google</span></td>
+            <td>เลือก Claude แล้วดูว่าให้สิทธิ์อะไรไว้ ทำทุกบัญชี Google ที่เคยเชื่อม (ส่วนตัวและหน่วยงาน) ดูคำอธิบายด้านล่างตาราง</td>
+          </tr>
+          <tr>
+            <td>GitHub</td>
+            <td><a href="https://github.com/settings/applications" target="_blank" rel="noopener">github.com/settings/applications</a><br><a href="https://github.com/settings/installations" target="_blank" rel="noopener">github.com/settings/installations</a></td>
+            <td>แท็บ Authorized OAuth Apps และ Authorized GitHub Apps: Revoke รายการของ Claude หน้า Installations: Uninstall หรือ Configure ให้เหลือเฉพาะ repo ที่ยังต้องใช้</td>
+          </tr>
+          <tr>
+            <td>บริการอื่น (Notion, Slack, Canva, Figma ฯลฯ)</td>
+            <td>หน้า Settings ของบริการนั้น หัวข้อ Connected apps หรือ Integrations</td>
+            <td>ลบการเชื่อมต่อของ Claude</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p><strong>ตัวอย่าง Google:</strong> เปิด <a href="https://myaccount.google.com/connections" target="_blank" rel="noopener">myaccount.google.com/connections</a> จะเห็นรายการแอปที่ลิงก์ไว้ กดที่ Claude เพื่อดูว่าให้สิทธิ์อะไรไว้</p>
+    <ul>
+      <li>ถ้าเห็น<strong>เฉพาะ Sign in with Google</strong> (ใช้ล็อกอินอย่างเดียว) แปลว่า Claude ไม่ได้เข้าถึง Drive หรือ Gmail ไม่จำเป็นต้องลบ และถ้าจะใช้ Claude บัญชีส่วนตัวต่อด้วย Google เดิม ก็เก็บไว้ได้</li>
+      <li>ถ้าเห็นสิทธิ์เข้าถึง <strong>Google Drive, Gmail หรือ Calendar</strong> ให้กด <span class="step">Delete all</span> ที่ท้ายหน้านั้น เพื่อถอนสิทธิ์ทั้งหมด</li>
+    </ul>
+
+    <h3>7.3 Claude Code ในเครื่อง (ถ้าเคยติดตั้ง MCP)</h3>
+    <p>เปิด Terminal แล้วดูรายการ MCP ที่ติดตั้งไว้</p>
+    <pre>claude mcp list</pre>
+    <p>ลบทีละตัว โดยแทน <code>ชื่อ</code> ด้วยชื่อที่เห็นในรายการ</p>
+    <pre>claude mcp remove ชื่อ</pre>
+    <p class="muted">ถ้าลบไม่ได้เพราะติดตั้งไว้ต่างระดับ ให้ระบุระดับเพิ่ม เช่น <code>claude mcp remove ชื่อ -s user</code> หรือ <code>-s project</code> และในโฟลเดอร์โปรเจกต์ ให้ตรวจไฟล์ <code>.mcp.json</code> ด้วย</p>
+
+    <h3>7.4 Claude Desktop app (ถ้าเคยตั้ง MCP แบบ local)</h3>
+    <ul>
+      <li>เปิด Settings &gt; Developer แล้วดูรายการ MCP servers หรือเปิดไฟล์ตั้งค่าโดยตรง
+        <ul>
+          <li>macOS: <code>~/Library/Application Support/Claude/claude_desktop_config.json</code></li>
+          <li>Windows: <code>%APPDATA%\Claude\claude_desktop_config.json</code></li>
+        </ul>
+      </li>
+      <li>ลบรายการใต้ <code>"mcpServers"</code> ที่ไม่ใช้แล้ว บันทึกไฟล์ แล้วปิดเปิดแอปใหม่</li>
+      <li>Extensions ที่ติดตั้งผ่านแอป ให้ปิดหรือถอนการติดตั้งในหน้า Settings &gt; Extensions</li>
+    </ul>
+
+    <h3>7.5 API key, token และส่วนขยายเบราว์เซอร์</h3>
+    <ul>
+      <li>ถ้าเคยใส่ API key หรือ token (เช่น GitHub token, Firebase key, Google API key) ไว้ในไฟล์ตั้งค่า MCP หรือในแชต ให้ลบออกจากไฟล์ แล้ว<strong>ยกเลิกคีย์เดิมและออกคีย์ใหม่</strong>ที่บริการต้นทาง</li>
+      <li>ส่วนขยาย Claude in Chrome: ถ้าไม่ใช้แล้ว ให้ถอนการติดตั้งจากหน้า Extensions ของ Chrome</li>
+    </ul>
+
+    <h2 id="faq">8. คำถามที่พบบ่อย</h2>
+    <h3>หลังวันที่ 24 ธ.ค. ยังใช้ Claude ได้อีกไหม</h3>
+    <p>ใช้ workspace ของโครงการไม่ได้แล้ว ถ้าต้องการใช้ต่อ สมัครแผนส่วนตัวได้เอง แล้วนำไฟล์ที่สำรองไว้ไปใช้ต่อ เช่น อัปโหลด Skill ใหม่ วาง instructions ใน Project ใหม่ หรือวางสรุปแชตเป็นบริบทตั้งต้น</p>
+    <h3>งานที่ต้องใช้ใน Showcase 19 ธ.ค. จะได้รับผลกระทบไหม</h3>
+    <p>ระหว่าง 18–20 ธ.ค. ยังใช้งานได้ตามปกติ แต่ควรเตรียมไฟล์นำเสนอ วิดีโอสาธิต และลิงก์แอปให้อยู่นอก Claude ไว้ก่อน เพื่อไม่ให้ติดปัญหาวันนำเสนอ</p>
+    <h3>ทำตามแล้วหาเมนูไม่เจอ หรือดาวน์โหลดไม่ได้</h3>
+    <p>แจ้งผู้ประสานงานโครงการผ่าน Google Classroom หรือกลุ่ม LINE ก่อนวันที่ 17 ธ.ค. พร้อมภาพหน้าจอ</p>
+
+    <footer>
+      ADT-RAISE Non-Degree Batch 2 สำนักวิชาเทคโนโลยีดิจิทัลประยุกต์ มหาวิทยาลัยแม่ฟ้าหลวง<br>
+      <a href="index.html">กลับไปหน้าคู่มือผู้เรียน</a>
+    </footer>
+  </div>
+</body>
+</html>
